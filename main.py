@@ -153,7 +153,7 @@ def get_external_products():
         return {
             "available": False,
             "source": url,
-            "message": f"Partner API is unavailable: {error.__class__.__name__}",
+            "message": f"Partner API is unavailable: {error}",
             "products": [],
         }
 
