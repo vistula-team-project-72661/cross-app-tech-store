@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Store</title>
+  <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+  <header>
+    <h1 id="storeName">Store</h1>
+    <p>Cross-Application REST API Integration</p>
+  </header>
+
+  <main>
+    <section class="card">
+      <h2 id="formTitle">Add product</h2>
+      <form id="productForm">
+        <input id="name" placeholder="Name" required maxlength="100">
+        <input id="price" type="number" step="0.01" min="0" placeholder="Price (PLN)" required>
+        <input id="category" placeholder="Category" required maxlength="50">
+        <input id="description" placeholder="Description" maxlength="500">
+        <button type="submit" id="saveBtn">Add</button>
+        <button type="button" id="cancelBtn" hidden>Cancel</button>
+      </form>
+      <p id="formError" class="error"></p>
+    </section>
+
+    <section class="card">
+      <h2>Our products <span class="badge local">local database</span></h2>
+      <table>
+        <thead><tr><th>ID</th><th>Name</th><th>Price</th><th>Category</th><th>Description</th><th></th></tr></thead>
+        <tbody id="ourProducts"></tbody>
+      </table>
+    </section>
+
+    <section class="card external">
+      <h2>External supplier products <span class="badge partner">partner REST API</span></h2>
+      <p id="externalStatus" class="muted">Loading...</p>
+      <table>
+        <thead><tr><th>ID</th><th>Name</th><th>Price</th><th>Category</th><th>Description</th></tr></thead>
+        <tbody id="externalProducts"></tbody>
+      </table>
+      <button id="reloadExternal">Reload external products</button>
+    </section>
+  </main>
+
+  <script src="/static/app.js"></script>
+</body>
+</html>
