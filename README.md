@@ -203,7 +203,7 @@ No secrets are stored in the repository. The database password exists only in th
 
 Local and external data in one view:
 
-![Application](doc/screenshots/app.png)
+![Application](doc/screenshots/apptech.png)
 
 ## Project structure
 
